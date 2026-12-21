@@ -11,7 +11,7 @@
 | Project | What it is | Status | Preview |
 |---|---|---|---|
 | **Matchcraft** | A workspace for professional matchmakers | Private prototype | [matchcraft-preview](https://github.com/jidemobell/matchcraft-preview) |
-| **Harmony Companion** | A music-theory and harmony companion for guitarists: type a progression, see what is going on and what to play instead | Working web + desktop app | [harmony-companion-preview](https://github.com/jidemobell/harmony-companion-preview) |
+| **Harmony Companion** | A music-theory and harmony companion for guitarists: type a progression, see what is going on and what to play instead | **Live** · free to try | [harmonycompanion.atensai.com](https://harmonycompanion.atensai.com) · [preview](https://github.com/jidemobell/harmony-companion-preview) |
 | **Locket** | A self-hosted control plane for a fleet of PocketBase instances | Released · MIT open source | [locket-preview](https://github.com/jidemobell/locket-preview) |
 | **Atensai Finance Manager** | A privacy-first personal finance app — your data stays on your device, with an on-device AI weekly briefing | Active build | [atensaifinancemanager-preview](https://github.com/jidemobell/atensaifinancemanager-preview) |
 | **prodlog** | A progress log for solo founders — track ideas from inception to execution | Early build | [prodlogonline-preview](https://github.com/jidemobell/prodlogonline-preview) |
@@ -28,9 +28,9 @@ A mobile-first workspace for professional matchmakers — bringing the day-to-da
 
 ### Harmony Companion — hear what a progression is doing
 
-A focused music-theory companion for guitarists. You type a chord progression; it explains the key, the scales that fit, the notes to aim for and avoid, and the chords you could play instead — each with a reason. Also plays the progression, listens to your guitar, and builds licks, rhythms, song forms and solo plans around it.
+A focused music-theory companion for guitarists. You type a chord progression; it explains the key, the scales that fit, the notes to aim for, how the chords move, and lines you could play instead — each with a reason. It also plays the progression and includes an engine surface and a tab checker.
 
-[**Preview repository →**](https://github.com/jidemobell/harmony-companion-preview)
+[**Try it live →**](https://harmonycompanion.atensai.com) · [**Preview repository →**](https://github.com/jidemobell/harmony-companion-preview)
 
 ### Locket — the case you carry your PocketBase fleet in
 
