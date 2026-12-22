@@ -13,7 +13,7 @@
 | **Matchcraft** | A workspace for professional matchmakers | Private prototype | [matchcraft-preview](https://github.com/jidemobell/matchcraft-preview) |
 | **Harmony Companion** | A music-theory and harmony companion for guitarists: type a progression, see what is going on and what to play instead | **Live** · free to try | [harmonycompanion.atensai.com](https://harmonycompanion.atensai.com) · [preview](https://github.com/jidemobell/harmony-companion-preview) |
 | **Locket** | A self-hosted control plane for a fleet of PocketBase instances | Released · MIT open source | [locket-preview](https://github.com/jidemobell/locket-preview) |
-| **Atensai Finance Manager** | A privacy-first personal finance app — your data stays on your device, with an on-device AI weekly briefing | Active build | [atensaifinancemanager-preview](https://github.com/jidemobell/atensaifinancemanager-preview) |
+| **Hearth** (Atensai Finance Manager) | A privacy-first personal finance app — your data stays on your device, with Folu, an on-device guide | **Coming soon** · live showcase | [hearth.atensai.com](https://hearth.atensai.com) · [preview](https://github.com/jidemobell/atensaifinancemanager-preview) |
 | **prodlog** | A progress log for solo founders — track ideas from inception to execution | Early build | [prodlogonline-preview](https://github.com/jidemobell/prodlogonline-preview) |
 | **PacketCruise Bench** | A native macOS app for running GNS3 network labs — no Qt, no browser tab, no Electron | v0.2 | [packetcruise-bench-preview](https://github.com/jidemobell/packetcruise-bench-preview) |
 | **StudyCircle** | A mobile app to find local Bible study groups and share struggles anonymously with genuine community support | Early build | [biblestudycircle-preview](https://github.com/jidemobell/biblestudycircle-preview) |
@@ -38,11 +38,11 @@ A self-hosted fleet dashboard for PocketBase: health, logs, backups, versions, o
 
 [**Preview repository →**](https://github.com/jidemobell/locket-preview) · [**Documentation →**](https://atensaiadmin.github.io/locket/)
 
-### Atensai Finance Manager — your private finance home
+### Hearth — your private finance home
 
-A privacy-first personal finance app for iOS and Android, built with Flutter. Track transactions, budgets, goals, loans, commitments and contracts; import bank statements; and get a weekly briefing from **Folu**, an on-device AI that never sends your raw transactions anywhere.
+A privacy-first personal finance app for iOS and Android, built with Flutter. Track transactions, budgets, goals, loans, commitments and contracts; import bank statements; and get a weekly briefing from **Folu**, an on-device guide. Hearth works from aggregated totals — never raw transactions — and is coming soon.
 
-[**Preview repository →**](https://github.com/jidemobell/atensaifinancemanager-preview)
+[**Visit Hearth →**](https://hearth.atensai.com) · [**Preview repository →**](https://github.com/jidemobell/atensaifinancemanager-preview)
 
 ### prodlog — a progress log for solo founders
 
